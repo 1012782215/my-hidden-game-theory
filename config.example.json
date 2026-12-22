@@ -1,0 +1,7 @@
+{
+  "jev": {
+    "baseUrl": "https://api.typesafe.ai",
+    "apiKey": "",
+    "model": "jev-latest"
+  }
+}
